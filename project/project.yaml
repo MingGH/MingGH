@@ -26,6 +26,14 @@
   tags:
     - 工具坞
     - 开发
+- name: waxwing
+  link: https://waxwing.996.ninja/
+  describe: 浏览器端文件加密，支持后量子混合公钥或口令，文件不上传
+  imgLink: https://img.996.ninja/ninjutsu/4ed82375e588ca02cf603b03540ab4b9.webp
+  tags:
+    - 加密
+    - 开源
+    - 开发
 - name: pixel-forge
   link: https://pixelforge.996.ninja/
   describe: 拖入任意图片，几秒内生成复古风格像素画。支持自定义调色板、专业抖动算法，所有处理在浏览器本地完成。
