@@ -85,3 +85,10 @@
   link: https://calendar.996.ninja/
   describe: 忍者 + 日历 
   imgLink: https://img.996.ninja/projects/cf36adb32efa2a7320283ebe0b658da3.webp
+- name: 咖迹 · 咖啡因残留计算器
+  link: https://caffeine.gongju.dev/
+  describe: 今晚这杯，几点散场？挑一杯刚买的咖啡，倒进 3D 青花杯，看咖啡因此刻还剩多少、几点能安心睡
+  imgLink: https://img.996.ninja/projects/b6152cd40fe3e406eff8931e05483de9.webp
+  tags:
+    - 咖啡因
+    - 工具
